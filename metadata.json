@@ -1,0 +1,6 @@
+{
+  "name": "Pombo Store",
+  "description": "Baixe jogos populares como Roblox, Minecraft e Angry Birds 2 com segurança e facilidade através da loja do pombo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
